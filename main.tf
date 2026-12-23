@@ -1,15 +1,15 @@
 
 provider "aws" {
-  region = "us-east-1"
+  region = "us-west-1"
 }
 
 resource "aws_instance" "one" {
   count         = 4
-  ami           = "ami-0b6d9d3d33ba97d99"
+  ami           = "ami-0bbc6941178e9f0a9"
   instance_type = "c7i-flex.large"
   key_name      = "rahamdocker"
 
-  vpc_security_group_ids = ["sg-0ddd6bbb55cfb8039"]
+  vpc_security_group_ids = ["sg-054d0d0333c295828"]
 
   tags = {
     Name = var.instance_names[count.index]
